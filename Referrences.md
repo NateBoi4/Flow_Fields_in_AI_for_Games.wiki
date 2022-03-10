@@ -11,3 +11,5 @@ http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter23_Crowd_Pathfinding_and_Ste
 https://tylerxhobbs.com/essays/2020/flow-fields#:~:text=Flow%20fields%20are%20based%20around,a%20point%20in%20the%20grid.
 
 https://www.aaai.org/Papers/AIIDE/2008/AIIDE08-031.pdf
+
+https://pastebin.com/u/JohnnyTurbo
