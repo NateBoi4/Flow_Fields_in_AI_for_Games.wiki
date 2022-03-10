@@ -8,4 +8,8 @@ Setting up the grid for the flow field should in some way including creating a c
 
 ## The Integration Field
 
+The integration field does the most amount of work towards getting the actual flow field to function as intended. The integration field used here is a somewhat similar algorithm to Dijkstra's algorithm. Each cell in the grid is treated as a Node with a cost, with the goal node having a cost of 0. The goal node is added to the queue. Then the current node is added to the start of the open list and then removed. Then each of the current nodes neighbors are checked and the neighbor with the next best cost is added to the open list. This process is repeated until a path to the goal node is revealed. The integration field works with the cost field to find the best path to the destination.
+
 ## Generate the Flow Field
+
+Finally, the main job of the flow field is to use the information provided by the integration field and set a vector direction for each cell in the grid.
